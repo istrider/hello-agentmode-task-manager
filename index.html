@@ -25,6 +25,13 @@
                                placeholder="Enter a new task"
                                required
                                aria-required="true">
+
+                        <label for="task-due" class="sr-only">Due date (optional)</label>
+                        <input type="date"
+                               id="task-due"
+                               class="task-due-input"
+                               aria-label="Task due date (optional)">
+
                         <button type="submit" class="add-task-btn">
                             Add Task
                         </button>
@@ -42,8 +49,14 @@
                 <ul id="task-list" class="task-list" role="list" aria-label="Task list">
                     <!-- Tasks will be added here dynamically -->
                 </ul>
-                <div class="task-summary">
-                    <p><span id="tasks-count">0</span> tasks remaining</p>
+                <div class="task-summary" aria-live="polite">
+                    <p>
+                        <span id="tasks-count">0</span> tasks remaining
+                        &middot;
+                        Next due: <span id="next-due">—</span>
+                        &middot;
+                        Overdue: <span id="overdue-count">0</span>
+                    </p>
                     <button id="clear-completed" class="clear-btn">Clear Completed</button>
                 </div>
             </section>

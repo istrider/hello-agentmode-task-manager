@@ -70,6 +70,14 @@ h1 {
     transition: border-color 0.3s ease;
 }
 
+.task-due-input {
+    width: 170px;
+    padding: 0.6rem;
+    border: 2px solid var(--secondary-color);
+    border-radius: var(--border-radius);
+    background: white;
+}
+
 .task-input:focus {
     outline: none;
     border-color: var(--primary-color);
@@ -157,6 +165,22 @@ h1 {
 .task-item.completed .task-text {
     text-decoration: line-through;
     color: #888;
+}
+
+/* Past due tasks highlight */
+.task-item.past-due {
+    border-left: 4px solid var(--danger-color);
+    background-color: #fff6f6;
+}
+
+.task-item.past-due .task-text {
+    color: var(--danger-color);
+}
+
+.task-due {
+    margin-left: 1rem;
+    font-size: 0.9rem;
+    color: #666;
 }
 
 .delete-btn {

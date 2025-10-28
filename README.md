@@ -4,13 +4,15 @@ A clean, responsive, and accessible task management web application built with H
 
 ## Features
 
-- Add, delete, and mark tasks as complete
-- Filter tasks by all, active, or completed status
-- Persistent storage using localStorage
-- Fully responsive design
-- Keyboard accessible
-- Screen reader friendly
-- Modern animations and transitions
+-- Add, delete, and mark tasks as complete
+-- Add an optional due date to tasks and show due dates in the UI
+-- Highlight past-due (overdue) tasks in red
+-- Filter tasks by all, active, or completed status
+-- Persistent storage using localStorage
+-- Fully responsive design
+-- Keyboard accessible
+-- Screen reader friendly
+-- Modern animations and transitions
 
 ## Technical Details
 
